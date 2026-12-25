@@ -11,6 +11,6 @@ scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket
 scoop install bolik/videotools
 ```
 
-- Homepage: https://bolik.online/videotools.php
+- Homepage: https://soft.bolik.online/index.php?slug=videotools
 - Releases: https://github.com/bolichik-hue/VideoTools/releases
 - License: proprietary (source code is not published)

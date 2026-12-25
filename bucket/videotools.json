@@ -1,12 +1,12 @@
 {
-    "version": "0.15.0",
+    "version": "0.16.1",
     "description": "Convert and merge videos on Windows: MP4, MKV, MOV, WebM, AVI, GIF, WebP, H.265/HEVC, AV1, subtitles and audio extraction",
-    "homepage": "https://bolik.online/videotools.php",
+    "homepage": "https://soft.bolik.online/index.php?slug=videotools",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bolichik-hue/VideoTools/releases/download/v0.15.0/VideoTools-Setup-0.15.0.exe",
-            "hash": "24c3565d244c55154ab218d42908382db88a81962b0c910a198035030a2c200d"
+            "url": "https://github.com/bolichik-hue/VideoTools/releases/download/v0.16.1/VideoTools-Setup-0.16.1.exe",
+            "hash": "461c94486da701dcd03ff1ba41edd72d37b317d47d87d9bbe52d05f5885c681f"
         }
     },
     "innosetup": true,
